@@ -9,4 +9,4 @@ Needed:
 Additional Notes:
 - new bone HP_GRAVITY_WELL for a GravWell Hardpoint
 - dark_isd_ii_turret.alo is a base ISD-II Octuple Turret
-- Textures marked with '*' are not needed on the dark variant of the Model
+- dummy turrets attached to the model disappearing when using the STEALTH ability, is a base game bug, cant fix that. But interestingly, using FORCE_CLOAK doesnt seem to have the problem.
