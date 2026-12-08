@@ -5,7 +5,3 @@ The Emperor's Shadow Guard, an elite unit within the Royal Guards, were force se
 Needed:
 - Animation Override from Thrawns Revenge
 - Royal Guard Textures from Thrawns Revenge
-
-
-Additional Notes:
-- only Melee variants
